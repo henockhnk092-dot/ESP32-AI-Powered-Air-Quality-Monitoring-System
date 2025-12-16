@@ -1,43 +1,34 @@
 # ESP32 AI Powered Air Quality Monitoring System
 
-> Project demonstrating technical skills and practical implementation
+> **Project demonstrating technical skills and practical implementation**
 
-## 📋 Table of Contents
-- [Overview](#overview)
-- [Technologies](#technologies)
-- [Features](#features)
-- [Technical Skills](#technical-skills)
-- [External Links](#external-links)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Project Status](#project-status)
-- [Keywords](#keywords)
+---
 
-## 🎯 Overview
-
-**Project Name:** ESP32 AI Powered Air Quality Monitoring System
+## 📋 Overview
 
 **Categories:** AI/Machine Learning, IoT/Embedded Systems
 
+**Technologies:** C++, ESP32
+
 **Project Period:** November 2025 - November 2025
 
-**Status:** Completed and Maintained
+**Status:** Completed and Maintained | **Last Updated:** November 2025
 
-**Last Updated:** November 2025
+---
 
-### Description
+## 🚀 Description
 
 Project demonstrating technical skills and practical implementation
 
-## 🚀 Technologies
+---
 
-C++, ESP32
-
-## ✨ Features
+## 💡 Project Highlights
 
 - Successfully developed and deployed ESP32 AI Powered Air Quality Monitoring System
 - Implemented using C++, ESP32
 - Demonstrated proficiency in AI/Machine Learning, IoT/Embedded Systems
+
+---
 
 ## 🛠️ Technical Skills
 
@@ -52,51 +43,37 @@ C++, ESP32
 - Performance Optimization
 - Artificial Intelligence
 
-## 🔗 External Links
+---
 
-Live Deployment (Netlify):
-- https://esp32-air-monitoring.netlify.app/
-- https://air-monitoring-esp32.netlify.app/
+## 🔗 Links & Resources
 
-Video Tutorials/Demos (YouTube):
-- https://www.youtube.com/watch?v=i8w_SCkEG_E
-- https://www.youtube.com/playlist?list=PLrZbkNpNVSwwkA3nnQ5o0Pg8w6GCSDgYA
-- https://www.youtube.com/watch?v=BHSLjuXQjG8
-- https://www.youtube.com/watch?v=TGtHY-SyurE
-- https://www.youtube.com/@HNK2005
-- https://www.youtube.com/watch?v=_WWKDHn3IXw
-- https://www.youtube.com/watch?v=menWj2VLLm4
+### 🌐 Live Deployments
+- [https://esp32-air-monitoring.netlify.app/](https://esp32-air-monitoring.netlify.app/)
+- [https://air-monitoring-esp32.netlify.app/](https://air-monitoring-esp32.netlify.app/)
 
-Other Resources:
-- https://www.instagram.com/hhnk.3693
-- https://aistudio.google.com/
-- http://[IP_ADDRESS
-- http://[YOUR_ESP32_IP_ADDRESS
-- https://www.espressif.com/en/products/socs/esp32
+### 📺 Video Tutorials
+- [https://www.youtube.com/watch?v=i8w_SCkEG_E](https://www.youtube.com/watch?v=i8w_SCkEG_E)
+- [https://www.youtube.com/playlist?list=PLrZbkNpNVSwwkA3nnQ5o0Pg8w6GCSDgYA](https://www.youtube.com/playlist?list=PLrZbkNpNVSwwkA3nnQ5o0Pg8w6GCSDgYA)
+- [https://www.youtube.com/watch?v=BHSLjuXQjG8](https://www.youtube.com/watch?v=BHSLjuXQjG8)
+- [https://www.youtube.com/watch?v=TGtHY-SyurE](https://www.youtube.com/watch?v=TGtHY-SyurE)
+- [https://www.youtube.com/@HNK2005](https://www.youtube.com/@HNK2005)
+- [https://www.youtube.com/watch?v=_WWKDHn3IXw](https://www.youtube.com/watch?v=_WWKDHn3IXw)
+- [https://www.youtube.com/watch?v=menWj2VLLm4](https://www.youtube.com/watch?v=menWj2VLLm4)
 
-## 📦 Installation
+### 🔧 Other Resources
+- [https://www.instagram.com/hhnk.3693](https://www.instagram.com/hhnk.3693)
+- [https://aistudio.google.com/](https://aistudio.google.com/)
+- [http://[IP_ADDRESS](http://[IP_ADDRESS)
+- [http://[YOUR_ESP32_IP_ADDRESS](http://[YOUR_ESP32_IP_ADDRESS)
+- [https://www.espressif.com/en/products/socs/esp32](https://www.espressif.com/en/products/socs/esp32)
 
-```bash
-# Clone the repository
-git clone https://github.com/HorizonHnk/ESP32-AI-Powered-Air-Quality-Monitoring-System
+---
 
-# Navigate to the project directory
-cd ESP32-AI-Powered-Air-Quality-Monitoring-System
+## 📦 Repository
 
-# Install dependencies (if applicable)
-# npm install
-# or
-# pip install -r requirements.txt
-```
+**GitHub:** [https://github.com/HorizonHnk/ESP32-AI-Powered-Air-Quality-Monitoring-System](https://github.com/HorizonHnk/ESP32-AI-Powered-Air-Quality-Monitoring-System)
 
-## 💻 Usage
-
-Please refer to the project-specific documentation for detailed usage instructions.
-
-## 📊 Project Status
-
-- **Status:** Completed and Maintained
-- **Last Updated:** November 2025
+---
 
 ## 🏷️ Keywords
 
@@ -109,16 +86,8 @@ C++, ESP32, AI/Machine Learning, IoT/Embedded Systems, Software Development, Com
 **Henock Mukonkole (HorizonHnk)**
 
 - GitHub: [@henockhnk092-dot](https://github.com/henockhnk092-dot/)
-- Portfolio: [86 Technical Projects](https://github.com/henockhnk092-dot/)
-
-## 📄 License
-
-This project is part of my professional portfolio. Please contact me for licensing information.
-
-## 🤝 Contributing
-
-This is a portfolio project, but feedback and suggestions are always welcome!
+- Portfolio: [90 Technical Projects](https://github.com/henockhnk092-dot/)
 
 ---
 
-*Generated as part of HorizonHnk's GitHub Portfolio Restoration Project*
+*Part of my professional portfolio showcasing expertise in AI/Machine Learning, IoT/Embedded Systems*
